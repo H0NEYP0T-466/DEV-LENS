@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="DEV-LENS — AI-assisted code review">
+</p>
+
 # DEV-LENS
 
 ![GitHub License](https://img.shields.io/github/license/H0NEYP0T-466/DEV-LENS?style=for-the-badge&color=brightgreen)
