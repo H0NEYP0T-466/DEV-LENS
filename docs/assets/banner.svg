@@ -1,11 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc"><title id="title">DEV-LENS — review your code</title><desc id="desc">The application's code pane and AI response pane are depicted as a code-review workspace. An illustrative JavaScript comparison bug is highlighted with a proposed fix.</desc>
-<rect width="1200" height="360" rx="10" fill="#101311"/><rect x="0" y="0" width="1200" height="72" fill="#191d1a"/>
-<g font-family="system-ui,sans-serif" fill="#e6ece7"><text x="37" y="50" font-size="47" font-weight="850" letter-spacing="-1">DEV<tspan fill="#4ade80">-LENS</tspan></text><text x="1160" y="46" text-anchor="end" font-size="25" fill="#a7bbb0">AI-powered code review</text></g>
-<path d="M0 72H1200" stroke="#4ade80" opacity=".8"/>
-<rect x="26" y="91" width="550" height="240" rx="12" fill="#181b19" stroke="#36493b" stroke-width="2"/><rect x="625" y="91" width="549" height="240" rx="12" fill="#181b19" stroke="#36493b" stroke-width="2"/>
-<g font-family="system-ui,sans-serif" font-weight="700" font-size="24" fill="#4ade80"><text x="49" y="126">Your Code</text><text x="648" y="126">AI Response</text></g>
-<g font-family="monospace" font-size="21" fill="#becbc1"><text x="48" y="161" fill="#697b70">1</text><text x="88" y="161">function isReady(value) {</text><rect x="81" y="177" width="474" height="33" rx="4" fill="#512b2c"/><text x="48" y="201" fill="#697b70">2</text><text x="93" y="201" fill="#fbc2c1">  return value = true;</text><text x="48" y="239" fill="#697b70">3</text><text x="88" y="239">}</text></g>
-<rect x="384" y="277" width="168" height="39" rx="7" fill="#4ade80"/><text x="468" y="303" text-anchor="middle" font-family="system-ui,sans-serif" fill="#11291a" font-size="20" font-weight="800">Review Code</text>
-<circle cx="600" cy="211" r="27" fill="#4ade80" stroke="#101311" stroke-width="5"/><path d="M587 211h24m-10-10 10 10-10 10" stroke="#11291a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<g font-family="system-ui,sans-serif"><text x="648" y="160" font-size="20" font-weight="700" fill="#e7b6a5">Assignment instead of comparison</text><text x="648" y="191" font-size="19" fill="#c1cbc4">The assignment changes the value.</text><text x="648" y="219" font-size="19" fill="#c1cbc4">Use a strict comparison instead:</text></g>
-<rect x="648" y="238" width="501" height="48" rx="7" fill="#123821"/><text x="669" y="269" font-family="monospace" font-size="22" fill="#8ef2b1">+ return value === true;</text><text x="1150" y="309" font-family="system-ui,sans-serif" font-size="15" text-anchor="end" fill="#91a79a">ILLUSTRATIVE REVIEW · NOT A LIVE RESULT</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">DEV-LENS</title><desc id="desc">A large glass magnifier catches green light as it reveals and focuses abstract code lines, inspired by the project's Gemini-assisted code review.</desc>
+<defs>
+<radialGradient id="bg" cx=".8" cy=".48" r=".78"><stop stop-color="#16362a"/><stop offset=".55" stop-color="#101914"/><stop offset="1" stop-color="#0b100d"/></radialGradient>
+<radialGradient id="glass" cx=".33" cy=".25" r=".78"><stop stop-color="#b9ffe0" stop-opacity=".2"/><stop offset=".7" stop-color="#3eb878" stop-opacity=".12"/><stop offset="1" stop-color="#071911" stop-opacity=".7"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8ffcf"/><stop offset=".23" stop-color="#4ade80"/><stop offset=".52" stop-color="#145c3a"/><stop offset=".7" stop-color="#c4ffd9"/><stop offset="1" stop-color="#197b45"/></linearGradient>
+<linearGradient id="handle"><stop stop-color="#121b18"/><stop offset=".45" stop-color="#4b6554"/><stop offset=".58" stop-color="#263c2e"/><stop offset="1" stop-color="#0b1710"/></linearGradient>
+<clipPath id="lens"><circle cx="898" cy="138" r="113"/></clipPath><clipPath id="round"><rect width="1200" height="340" rx="20"/></clipPath>
+</defs><g clip-path="url(#round)">
+<rect width="1200" height="340" fill="url(#bg)"/>
+<g stroke="#315d42" stroke-width="6" stroke-linecap="round" opacity=".26"><path d="M645 60H1133M692 92H1177M630 126H1110M704 160H1170M667 194H1165M632 228H1128M697 262H1206M632 295H1120"/></g>
+<ellipse cx="946" cy="299" rx="265" ry="37" fill="#08110a" opacity=".7"/>
+<path d="M968 221L1092 333" stroke="#09150e" stroke-width="45" stroke-linecap="round"/><path d="M971 218L1094 330" stroke="url(#handle)" stroke-width="35" stroke-linecap="round"/><path d="M978 217L1099 328" stroke="#6c9b7b" stroke-width="3" stroke-linecap="round" opacity=".7"/><path d="M1000 247l25 22" stroke="#4ade80" stroke-width="37" stroke-linecap="butt"/>
+<circle cx="898" cy="138" r="129" fill="#06120c" stroke="#325b44" stroke-width="3"/>
+<circle cx="898" cy="138" r="120" fill="url(#glass)" stroke="url(#metal)" stroke-width="12"/>
+<g clip-path="url(#lens)" stroke-linecap="round"><g stroke="#1b7650" stroke-width="9"><path d="M795 68H965M790 96H1025M817 180H997M790 210H944"/></g><path d="M792 127h192" stroke="#a6fec8" stroke-width="10"/><path d="M820 151h142" stroke="#6ceb9c" stroke-width="9"/><path d="M855 154l26 25 61-73" stroke="#d2ffdd" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M803 100A104 104 0 0 1 886 34" fill="none" stroke="#edfff3" stroke-width="5" stroke-linecap="round" opacity=".8"/><path d="M951 227A106 106 0 0 0 997 150" fill="none" stroke="#8ffcb9" stroke-width="3" opacity=".64"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="56" y="153" font-size="104" letter-spacing="-6" font-weight="900" fill="#f0f6f0">DEV<tspan fill="#4ade80">-LENS</tspan></text><text x="62" y="207" font-size="31" fill="#b8dbbf">See your code in a new light.</text></g>
+</g></svg>
